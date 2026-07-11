@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Profile-Verification</title>
+<title>Cyber Security Awareness Demo</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
@@ -192,13 +192,13 @@ color:#ffd54f;
 <div class="container" id="form">
 
 <div class="logo">
-🛡️ <span>Profile-Verification</span>
+🛡️ <span>Cyber Security Demo</span>
 </div>
 
-<h2>Profile-Verification</h2>
+<h2>Security Awareness Challenge</h2>
 
 <p class="subtitle">
-Kindly provide the Basic Details Below.
+Complete this short awareness exercise.
 </p>
 
 <input placeholder="Full Name">
@@ -209,17 +209,14 @@ Kindly provide the Basic Details Below.
 
 <input placeholder="Phone Number">
 
-<input placeholder="Bank Account Number">
-
-<input placeholder="UPI Id / PayPal Id">
-  
 <label>
 
 <input type="checkbox">
 
-I confirm that I grant permission to autodebit the required amount.
+I confirm that I have verified this website before entering any personal information.
 
 </label>
+
 <button onclick="showResult()">
 
 Continue
@@ -230,24 +227,61 @@ Continue
 
 <div class="container" id="result">
 
-<h1>YOU GOT SCAMMED!</h1>
+<h1>🤣</h1>
 
-<h2>Your amount will be debited automatically in 10 Mins.</h2>
+<h2>YOU GOT SCAMMED!</h2>
 
-<p>
-To stop this autodebit contact:- 8825569126
+<p style="font-size:18px">
+
+This was a cybersecurity awareness demonstration.
+
 </p>
+
+<div class="card">
+
+<p class="good">
+
+✅ Nothing you typed was saved.
+
+</p>
+
+<p class="good">
+
+✅ Nothing was transmitted.
+
+</p>
+
+<p class="warning">
+
+⚠️ If this had been a malicious website, your personal information could have been exposed.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<b>Remember:</b>
+
+<p>✔ Verify links before clicking.</p>
+
+<p>✔ Check the domain name carefully.</p>
+
+<p>✔ Never trust unexpected messages asking for personal details.</p>
+
+<p>✔ When in doubt, contact the organization directly.</p>
+
+</div>
 
 </div>
 
 <script>
 
-function show(){
+function showResult(){
 
 document.getElementById("form").style.display="none";
-document.getElementById("result").style.display="block";
 
-window.scrollTo(0,0);
+document.getElementById("result").style.display="block";
 
 }
 
